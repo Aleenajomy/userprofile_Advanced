@@ -1,23 +1,39 @@
-import logo from './logo.svg';
+import React, { useState, useEffect } from 'react';
+import UserList from './components/UserList';
+import Spinner from './components/Spinner';
 import './App.css';
 
 function App() {
+  const [users, setUsers] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    setTimeout(() => {
+      fetch('https://jsonplaceholder.typicode.com/users')
+        .then(response => response.json())
+        .then(data => {
+          setUsers(data);
+          setLoading(false);
+        })
+        .catch(error => {
+          console.error('Error fetching users:', error);
+          setLoading(false);
+        });
+    }, 2000);
+  }, []);
+
+  if (loading) {
+    return (
+      <div className="loading-container">
+        <Spinner />
+      </div>
+    );
+  }
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app-container">
+      <h1 style={{ textAlign: 'center', marginBottom: 40 }}>User Profiles</h1>
+      <UserList users={users} />
     </div>
   );
 }

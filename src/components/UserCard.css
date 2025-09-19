@@ -1,0 +1,101 @@
+/*.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}*/
+
+/*.card {
+  border: 1px solid #ddd;
+  border-radius: 0px;
+  padding: 0px;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  background: rgb(90, 82, 82);
+}*/
+
+.avatar-container {
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #666;
+  padding: 10px;
+  background-color: #fafafa;
+}
+
+.avatar {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+}
+
+.name {
+  border-top: 1px solid #eee;
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  padding-top: 15px;
+}
+
+.contact-info {
+  margin-bottom: 20px;
+  padding: 0% 20px;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+.contact-item {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #666;
+  gap: 8px;
+}
+
+.icon {
+  margin-right: 8px;
+  width: 16px;
+}
+
+.actions {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+  background-color: #fafafa;
+  max-width: 100%;
+  background-size: cover;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  padding: 8px;
+  margin-right: 10px;
+  color: #999;
+}
+
+.action-btn:hover {
+  background-color: #f5f5f5;
+}
+
+.action-btn.like {
+  color: #e74c3c;
+}
+
+.like-container {
+  display: inline-block;
+  border-right: 1px solid #eee;
+}
+
+.edit-container{
+  display: inline-block;
+  border-right: 1px solid #eee;
+  margin: 0 15px;
+}
+
+.delete-container{
+  display: inline-block;
+}
